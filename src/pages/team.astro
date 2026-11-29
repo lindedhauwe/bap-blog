@@ -1,20 +1,54 @@
 ---
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
+import { getPosts } from '../lib';
+import { url, formatDate } from '../consts';
 
 const team = await getCollection('team');
+const posts = await getPosts();
+const firstName = (id: string) => team.find((m) => m.id === id)?.data.name.split(' ')[0] ?? id;
+
+// Posts without authors (or with all of us) are teamwork.
+const isTeamPost = (authors?: string[]) => !authors || team.every((m) => authors.includes(m.id));
+const teamPosts = posts.filter((p) => isTeamPost(p.data.authors)).length;
+
+const members = team.map((m) => ({
+  ...m.data,
+  id: m.id,
+  posts: posts
+    .filter((p) => !isTeamPost(p.data.authors) && p.data.authors!.includes(m.id))
+    .map((p) => ({
+      id: p.id,
+      title: p.data.title,
+      date: p.data.date,
+      with: p.data.authors!.filter((a) => a !== m.id).map(firstName),
+    })),
+}));
 ---
 
 <Base title="Team">
   <div class="container">
     <h1>Team roles</h1>
-    <p class="muted">Who does what. Each post shows who worked on it.</p>
+    <p class="muted">Who does what. Most of the work we do together: <a href={url('')}>{teamPosts} posts</a> are by all of us. Below are the tasks each of us took on, with the posts about them.</p>
     <div class="grid">
-      {team.map(({ data }) => (
+      {members.map((m) => (
         <section class="card">
-          <h2>{data.name}</h2>
-          <p class="roles">{data.roles.join(' · ')}</p>
-          <ul>{data.tasks.map((task) => <li>{task}</li>)}</ul>
+          <h2>{m.name}</h2>
+          <p class="roles">{m.roles.join(' · ')}</p>
+          <ul>{m.tasks.map((task) => <li>{task}</li>)}</ul>
+          {m.posts.length > 0 && (
+            <>
+              <h3>Posts <span class="muted">({m.posts.length})</span></h3>
+              <ul class="posts">
+                {m.posts.map((p) => (
+                  <li>
+                    <a href={url(`posts/${p.id}/`)}>{p.title}</a>
+                    <span class="muted"> · {formatDate(p.date)}{p.with.length > 0 && ` · with ${p.with.join(' & ')}`}</span>
+                  </li>
+                ))}
+              </ul>
+            </>
+          )}
         </section>
       ))}
     </div>
@@ -22,8 +56,12 @@ const team = await getCollection('team');
 </Base>
 
 <style>
-  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1rem; margin-top: 2rem; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1rem; margin-top: 2rem; align-items: start; }
   h2 { margin: 0; font-size: 1.3rem; }
+  h3 { font-size: 1rem; margin: 1.25rem 0 .5rem; padding-top: 1rem; border-top: 1px solid var(--border); }
   .roles { font-weight: 600; margin: .25rem 0 .75rem; }
   ul { padding-left: 1.1rem; margin: 0; }
+  li + li { margin-top: .3rem; }
+  .posts { font-size: .9rem; }
+  .posts .muted { font-size: .8rem; }
 </style>

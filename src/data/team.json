@@ -3,18 +3,34 @@
     "id": "linde",
     "name": "Linde D'Hauwe",
     "roles": ["UX", "Design", "Development"],
-    "tasks": ["Describe what Linde is responsible for"]
+    "tasks": [
+      "Validation and activation of our concept, with Naomi",
+      "Reworking the five mini-game concepts around real books",
+      "Designing the comedy minigame, and the adventure and fantasy minigames with Naomi",
+      "Building the fantasy minigame and the tutorials in every intro",
+      "One colour palette for all games, with Naomi"
+    ]
   },
   {
     "id": "femke",
     "name": "Femke De Latter",
     "roles": ["UX", "Design", "Development"],
-    "tasks": ["Describe what this teammate is responsible for"]
+    "tasks": [
+      "Technical research and the controllers: accelerometer and Nunchuk",
+      "Building the history, detective and comedy minigames",
+      "Client meetings, the project pitch and the Aluvision visit",
+      "Testing with the target group"
+    ]
   },
   {
     "id": "naomi",
     "name": "Naomi Desmet",
     "roles": ["UX", "Design", "Development"],
-    "tasks": ["Describe what this teammate is responsible for"]
+    "tasks": [
+      "Validation and activation of our concept, with Linde",
+      "Designing the history and detective minigames, and the adventure and fantasy minigames with Linde",
+      "Building the adventure minigame",
+      "One colour palette for all games, with Linde"
+    ]
   }
 ]

@@ -27,7 +27,7 @@ const members = team.map((m) => ({
 ---
 
 <Base title="Team">
-  <div class="container">
+  <div class="container wide">
     <h1>Team roles</h1>
     <p class="muted">Who does what. Most of the work we do together: <a href={url('')}>{teamPosts} posts</a> are by all of us. Below are the tasks each of us took on, with the posts about them.</p>
     <div class="grid">
@@ -56,7 +56,7 @@ const members = team.map((m) => ({
 </Base>
 
 <style>
-  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1rem; margin-top: 2rem; align-items: start; }
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 2rem; align-items: start; }
   h2 { margin: 0; font-size: 1.3rem; }
   h3 { font-size: 1rem; margin: 1.25rem 0 .5rem; padding-top: 1rem; border-top: 1px solid var(--border); }
   .roles { font-weight: 600; margin: .25rem 0 .75rem; }
@@ -64,4 +64,5 @@ const members = team.map((m) => ({
   li + li { margin-top: .3rem; }
   .posts { font-size: .9rem; }
   .posts .muted { font-size: .8rem; }
+  @media (max-width: 860px) { .grid { grid-template-columns: 1fr; } }
 </style>

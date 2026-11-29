@@ -175,3 +175,15 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
 .prose video { display: block; width: 100%; height: auto; border-radius: var(--radius); background: var(--border); }
 .prose figure:not(.chart) { margin: 2rem 0; }
 .prose figure:not(.chart) figcaption { margin-top: .5rem; color: var(--muted); font-size: .9rem; }
+
+/* Colour palette in a post: <div class="palette"><div class="swatches"><span style="--c:#hex">#hex</span>…</div></div> */
+.prose .palette { display: grid; gap: .75rem; margin: 1.5rem 0 2rem; }
+.prose .palette-row { display: grid; grid-template-columns: 7rem 1fr; align-items: center; gap: .75rem; }
+.prose .palette-row > strong { font-size: .85rem; }
+.prose .swatches { display: flex; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--border); }
+.prose .swatches span {
+  flex: 1; min-height: 3rem; background: var(--c); display: flex; align-items: flex-end;
+  padding: .3rem .4rem; font-size: .7rem; font-family: ui-monospace, monospace;
+  color: #fff; text-shadow: 0 0 3px rgba(0,0,0,.6);
+}
+@media (max-width: 560px) { .prose .palette-row { grid-template-columns: 1fr; gap: .3rem; } }

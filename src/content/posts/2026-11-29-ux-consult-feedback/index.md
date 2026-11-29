@@ -29,6 +29,14 @@ Each game now has a short practice moment right after the explanation cards. Eve
 | Detective | Find a hidden clue with the magnifying glass | Catch the wolf with the net as it walks by |
 | Adventure | Fill the bucket on a puddle and throw the water out | Grab the wheel and turn it left and right |
 
+This is the intro of the history game, before and after:
+
+![Before: the history intro with the two player cards, the trowel and the brush next to them, and a brown "Druk op een knop om te starten" button at the bottom](./history-before.jpg)
+*Before: read the cards, then press a button to start.*
+
+![After: the same intro, but the trowel and the brush are now the players' cursors, with a sand spot to dig away and a dusty find to brush clean, and the text "Probeer het eerst allebei even!" at the bottom](./history-after.jpg)
+*After: each player holds their tool and practises on a sand spot and a dusty find first.*
+
 Some choices we made:
 
 - **Hold your tool right away.** In the intro, the hands used to be the cursor, and you only got your tool once the game started. Now the tool next to your card becomes your cursor as soon as the cards are up. You learn to move with the real tool before it counts.

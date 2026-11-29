@@ -6,6 +6,8 @@ tags: [design, feedback]
 olr: [OLR03-I-1, OLR02-I-1]
 authors: [linde, naomi]
 cover: ./fantasy-after.jpg
+ai: >-
+  AI (Claude) only translated our text for this post into English. The feedback, the palette, the recoloured assets and all design choices are our own work.
 ---
 
 ## The feedback

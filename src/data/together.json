@@ -1,0 +1,30 @@
+[
+  {
+    "task": "Research: the briefing, reading motivation, our target audience and a survey",
+    "posts": ["2026-10-28-analysing-the-briefing", "2026-10-28-desk-research", "2026-10-28-target-audience", "2026-10-28-survey", "2026-10-29-survey-results"]
+  },
+  {
+    "task": "From ideas to one concept: How Might We questions, ideation, personas, user flow and mini-games",
+    "posts": ["2026-10-29-how-might-we", "2026-10-29-ideation", "2026-10-29-personas", "2026-10-29-one-concept", "2026-10-30-user-flow", "2026-10-30-mini-games", "2026-11-16-final-concept-briefing"]
+  },
+  {
+    "task": "Visiting Boektopia: interviews with families and analysing the data",
+    "posts": ["2026-11-01-preparing-boektopia-visit", "2026-11-03-boektopia-visit-interviews", "2026-11-04-analysing-the-data"]
+  },
+  {
+    "task": "Broader research and our visual style",
+    "posts": ["2026-11-10-broader-research", "2026-11-11-style-initiation"]
+  },
+  {
+    "task": "Pitches and meetings with Boektopia",
+    "posts": ["2026-10-30-client-pitch", "2026-10-30-pitch-to-peers", "2026-11-08-client-feedback", "2026-11-12-client-meeting", "2026-11-16-client-meeting-prep", "2026-11-24-client-meeting-3"]
+  },
+  {
+    "task": "Coach meetings and consults",
+    "posts": ["2026-10-29-coach-meeting-1", "2026-11-16-coach-meeting-2", "2026-11-23-coach-meeting-3", "2026-11-10-ux-consult", "2026-11-10-vd-consult-1", "2026-11-13-dev-consult"]
+  },
+  {
+    "task": "Setting up this process blog",
+    "posts": ["2026-10-29-setting-up-the-blog"]
+  }
+]

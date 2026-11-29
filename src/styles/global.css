@@ -187,3 +187,10 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
   color: #fff; text-shadow: 0 0 3px rgba(0,0,0,.6);
 }
 @media (max-width: 560px) { .prose .palette-row { grid-template-columns: 1fr; gap: .3rem; } }
+
+/* Small assets side by side in a post */
+.prose .asset-pairs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; align-items: end; margin: 1.5rem 0 2rem; }
+.prose .asset-pairs figure { margin: 0; text-align: center; }
+.prose .asset-pairs img { width: 100%; max-height: 9rem; object-fit: contain; border-radius: 0; }
+.prose .asset-pairs figcaption { margin-top: .4rem; color: var(--muted); font-size: .8rem; }
+@media (max-width: 560px) { .prose .asset-pairs { grid-template-columns: repeat(2, 1fr); } }

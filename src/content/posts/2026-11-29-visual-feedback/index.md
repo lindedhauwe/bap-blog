@@ -64,17 +64,12 @@ Because the files kept the same names and sizes, the games picked up the new ver
 
 **History.** The finds use the palette colours too, like the pharaoh mask and the dinosaur skull.
 
-![Before: the pharaoh mask with light blue stripes](./pharaoh-before.png)
-*The pharaoh mask, before*
-
-![After: the pharaoh mask with deeper blue stripes from the palette](./pharaoh-after.png)
-*The pharaoh mask, after*
-
-![Before: the dinosaur skull in light, pinkish brown](./dino-before.png)
-*The dinosaur skull, before*
-
-![After: the dinosaur skull in the warmer browns from the palette](./dino-after.png)
-*The dinosaur skull, after*
+<div class="asset-pairs">
+  <figure><img src="../../images/visual-feedback/pharaoh-before.png" alt="Before: the pharaoh mask with light blue stripes"><figcaption>Pharaoh, before</figcaption></figure>
+  <figure><img src="../../images/visual-feedback/pharaoh-after.png" alt="After: the pharaoh mask with deeper blue stripes from the palette"><figcaption>Pharaoh, after</figcaption></figure>
+  <figure><img src="../../images/visual-feedback/dino-before.png" alt="Before: the dinosaur skull in light, pinkish brown"><figcaption>Dinosaur skull, before</figcaption></figure>
+  <figure><img src="../../images/visual-feedback/dino-after.png" alt="After: the dinosaur skull in the warmer browns from the palette"><figcaption>Dinosaur skull, after</figcaption></figure>
+</div>
 
 ### 4. Calmer fantasy: fewer colours, borders only where you play
 

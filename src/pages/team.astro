@@ -41,20 +41,7 @@ const members = team.map((m) => ({
 <Base title="Team">
   <div class="container wide">
     <h1>Team roles</h1>
-    <p class="muted">Who does what. Most of the work we did together. Below that are the tasks each of us took on, with the posts about them.</p>
-
-    <section class="card together">
-      <h2>Together</h2>
-      <p class="roles">Femke, Linde &amp; Naomi · {teamPosts.length} posts</p>
-      <div class="groups">
-        {groups.map((g) => (
-          <div>
-            <h3>{g.task}</h3>
-            <ul class="posts">{g.posts.map((p) => <li><a href={url(`posts/${p.id}/`)}>{p.title}</a></li>)}</ul>
-          </div>
-        ))}
-      </div>
-    </section>
+    <p class="muted">Who does what: the tasks each of us took on, and below that everything we did together, with the posts about them.</p>
 
     <div class="grid">
       {members.map((m) => (
@@ -78,11 +65,24 @@ const members = team.map((m) => ({
         </section>
       ))}
     </div>
+
+    <section class="card together">
+      <h2>Together</h2>
+      <p class="roles">Femke, Linde &amp; Naomi · {teamPosts.length} posts</p>
+      <div class="groups">
+        {groups.map((g) => (
+          <div>
+            <h3>{g.task}</h3>
+            <ul class="posts">{g.posts.map((p) => <li><a href={url(`posts/${p.id}/`)}>{p.title}</a></li>)}</ul>
+          </div>
+        ))}
+      </div>
+    </section>
   </div>
 </Base>
 
 <style>
-  .together { margin-top: 2rem; }
+  .together { margin-top: 1rem; }
   .groups { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 1.5rem; }
   .groups h3 { border-top: 1px solid var(--border); }
   .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 2rem; align-items: start; }

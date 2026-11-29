@@ -32,7 +32,7 @@ We also showed a 3D model of **what our installation would look like**: an LED w
 ## Our questions
 
 1. Do we have to move our assets out of the `public` folder?
-2. Does the game have to come online? Is that necessary for us?
+2. Does the game have to come online? Is that necessary for us or the client?
 3. What does the jury look at for development?
 4. We'll most likely continue with the **accelerometer**, buy a smaller ESP32 and put it in a **3D-printed casing**.
 5. We'll hand over our project to the client as a code package with instructions on how to install it. But which **device** should we recommend?

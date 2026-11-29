@@ -52,13 +52,6 @@ The brown "Druk op een knop om te starten" ("Press a button to start") button is
 
 A button let one player start the game while the other wasn't ready. The countdown gives both players the same moment to get ready, and it makes the step from practice to the real game clear. The game starts as "Start!" disappears, so the screen isn't cluttered while the characters come in.
 
-### Smaller fixes in the fantasy game
-
-- **Monkeys only for the witch.** The flying monkeys were both one of the witch's attacks and a spell for player 2. That was confusing, so now only the witch uses them.
-- **Health bar above the witch.** It is smaller and sits right above her head, so you see at a glance whose health it is.
-- **New background.** The new background has the shelves, torch and cauldron drawn in. During the explanation, the room is still empty, so the cards and the tutorial stand out.
-- **The book opens by itself.** At the end, the book now opens on its own, with no extra button press.
-
 ## How we built it (development)
 
 ### One pattern for every game

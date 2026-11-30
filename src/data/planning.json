@@ -22,12 +22,12 @@
         },
         {
           "title": "Concept al een deel meer uitwerken",
-          "status": "doing",
+          "status": "done",
           "people": []
         },
         {
           "title": "Concept kiezen",
-          "status": "doing",
+          "status": "done",
           "people": []
         },
         {
@@ -71,42 +71,642 @@
       "week": 2,
       "start": "2026-11-02",
       "end": "2026-11-08",
-      "tasks": []
+      "tasks": [
+        {
+          "title": "Feedback pitchdeck verwerken",
+          "status": "done",
+          "people": []
+        },
+        {
+          "title": "Design principles",
+          "status": "done",
+          "people": []
+        },
+        {
+          "title": "Blog aanvullen",
+          "status": "done",
+          "people": []
+        },
+        {
+          "title": "Ideatie fase 2",
+          "status": "done",
+          "people": []
+        },
+        {
+          "title": "Klant contacteren met vragen",
+          "status": "done",
+          "people": []
+        },
+        {
+          "title": "Concept afstemmen op nieuwe informatie",
+          "status": "done",
+          "people": []
+        },
+        {
+          "title": "Analyseren bevraging",
+          "status": "done",
+          "people": []
+        },
+        {
+          "title": "Boektopia visit",
+          "status": "done",
+          "people": []
+        }
+      ]
     },
     {
       "week": 3,
       "start": "2026-11-09",
       "end": "2026-11-15",
-      "tasks": []
+      "tasks": [
+        {
+          "title": "technical research 2 controller opties",
+          "status": "done",
+          "people": []
+        },
+        {
+          "title": "blog post DEV expert desk",
+          "status": "done",
+          "people": []
+        },
+        {
+          "title": "blog post VD expert desk",
+          "status": "done",
+          "people": []
+        },
+        {
+          "title": "blog post UX expert desk",
+          "status": "done",
+          "people": []
+        },
+        {
+          "title": "1ste style aanzet (mini-game scene)",
+          "status": "done",
+          "people": []
+        },
+        {
+          "title": "minigames bestaande elementen gaan uitzoeken",
+          "status": "done",
+          "people": []
+        },
+        {
+          "title": "fysiek aspect naar boeken, de after experience",
+          "status": "done",
+          "people": []
+        },
+        {
+          "title": "technical research LED scherm + docking station",
+          "status": "done",
+          "people": []
+        },
+        {
+          "title": "meerwaarde van ons project na het verlaten van boektopia",
+          "status": "done",
+          "people": []
+        },
+        {
+          "title": "needs en values van gesplitste doelgroep",
+          "status": "done",
+          "people": []
+        },
+        {
+          "title": "more than human design (ecologische materialen, duurzaamheid, …)",
+          "status": "done",
+          "people": []
+        },
+        {
+          "title": "research buiten lezen (gedrag, spelen, psychologie)",
+          "status": "done",
+          "people": []
+        },
+        {
+          "title": "nadenken over inclusiviteit",
+          "status": "done",
+          "people": []
+        },
+        {
+          "title": "Minigames versimpelen naar 1-2 min",
+          "status": "done",
+          "people": []
+        },
+        {
+          "title": "hmw “what fits THEM” beter verwoorden",
+          "status": "done",
+          "people": []
+        },
+        {
+          "title": "persona data gaan weergeven",
+          "status": "done",
+          "people": []
+        },
+        {
+          "title": "styleboard(s)",
+          "status": "done",
+          "people": []
+        },
+        {
+          "title": "minigames opstellen",
+          "status": "done",
+          "people": []
+        },
+        {
+          "title": "meeting client",
+          "status": "done",
+          "people": []
+        },
+        {
+          "title": "concept op feedback afstemmen",
+          "status": "done",
+          "people": []
+        }
+      ]
     },
     {
       "week": 4,
       "start": "2026-11-16",
       "end": "2026-11-22",
-      "tasks": []
+      "tasks": [
+        {
+          "title": "testing 1",
+          "status": "done",
+          "people": [
+            "Femke De Latter"
+          ]
+        },
+        {
+          "title": "home screen & keuzemenu in code",
+          "status": "done",
+          "people": [
+            "Femke De Latter"
+          ]
+        },
+        {
+          "title": "geschiedenis game in code",
+          "status": "done",
+          "people": [
+            "Femke De Latter"
+          ]
+        },
+        {
+          "title": "slides project pitch",
+          "status": "done",
+          "people": [
+            "Femke De Latter"
+          ]
+        },
+        {
+          "title": "assets UI",
+          "status": "done",
+          "people": [
+            "Femke De Latter"
+          ]
+        },
+        {
+          "title": "game in code startup",
+          "status": "done",
+          "people": [
+            "Femke De Latter"
+          ]
+        },
+        {
+          "title": "assets geschiedenis",
+          "status": "done",
+          "people": [
+            "naomi"
+          ]
+        },
+        {
+          "title": "assets detectieve",
+          "status": "done",
+          "people": [
+            "naomi"
+          ]
+        },
+        {
+          "title": "assets fantasie",
+          "status": "done",
+          "people": [
+            "naomi",
+            "Linde D'Hauwe"
+          ]
+        },
+        {
+          "title": "assets komedie",
+          "status": "done",
+          "people": [
+            "Linde D'Hauwe"
+          ]
+        },
+        {
+          "title": "assets home screen",
+          "status": "done",
+          "people": [
+            "Linde D'Hauwe"
+          ]
+        },
+        {
+          "title": "Assets avontuur",
+          "status": "done",
+          "people": [
+            "Linde D'Hauwe"
+          ]
+        },
+        {
+          "title": "Demo video voor pitch vrijdag",
+          "status": "done",
+          "people": [
+            "naomi"
+          ]
+        },
+        {
+          "title": "Info architecture",
+          "status": "done",
+          "people": [
+            "Linde D'Hauwe"
+          ]
+        },
+        {
+          "title": "Final concept af",
+          "status": "done",
+          "people": [
+            "Femke De Latter",
+            "naomi",
+            "Linde D'Hauwe"
+          ]
+        },
+        {
+          "title": "Final games uitwerken",
+          "status": "done",
+          "people": [
+            "Linde D'Hauwe"
+          ]
+        },
+        {
+          "title": "Tests uitschrijven Nunchucks & accelerometer",
+          "status": "done",
+          "people": [
+            "Femke De Latter"
+          ]
+        },
+        {
+          "title": "Simon gesprek (maandag 14u)",
+          "status": "done",
+          "people": [
+            "Femke De Latter",
+            "naomi",
+            "Linde D'Hauwe"
+          ]
+        },
+        {
+          "title": "Meeting client (dinsdag 9u)",
+          "status": "done",
+          "people": [
+            "Femke De Latter",
+            "Linde D'Hauwe",
+            "naomi"
+          ]
+        }
+      ]
     },
     {
       "week": 5,
       "start": "2026-11-23",
       "end": "2026-11-29",
-      "tasks": []
+      "tasks": [
+        {
+          "title": "Fantasie minigame poses maken",
+          "status": "done",
+          "people": [
+            "naomi"
+          ]
+        },
+        {
+          "title": "Main screen visuals",
+          "status": "done",
+          "people": [
+            "naomi"
+          ]
+        },
+        {
+          "title": "Book recommendations met list client",
+          "status": "done",
+          "people": [
+            "Linde D'Hauwe"
+          ]
+        },
+        {
+          "title": "intro tutorials code/ux",
+          "status": "done",
+          "people": [
+            "Linde D'Hauwe"
+          ]
+        },
+        {
+          "title": "blogpost feedback ux",
+          "status": "done",
+          "people": [
+            "Linde D'Hauwe"
+          ]
+        },
+        {
+          "title": "blogpost feedback visual",
+          "status": "done",
+          "people": [
+            "Linde D'Hauwe"
+          ]
+        },
+        {
+          "title": "blogpost feedback code",
+          "status": "done",
+          "people": [
+            "Femke De Latter"
+          ]
+        },
+        {
+          "title": "Testing school prep",
+          "status": "doing",
+          "people": []
+        },
+        {
+          "title": "Testing 1 prep",
+          "status": "doing",
+          "people": []
+        },
+        {
+          "title": "materiaallijst concept opstellen voor de bouwers van 4Urenting",
+          "status": "doing",
+          "people": [
+            "Femke De Latter"
+          ]
+        },
+        {
+          "title": "Controller afkloppen",
+          "status": "done",
+          "people": [
+            "Femke De Latter",
+            "naomi",
+            "Linde D'Hauwe"
+          ]
+        },
+        {
+          "title": "controllers on esp32",
+          "status": "done",
+          "people": [
+            "Femke De Latter"
+          ]
+        },
+        {
+          "title": "Aluvision visit prep",
+          "status": "done",
+          "people": [
+            "Femke De Latter"
+          ]
+        },
+        {
+          "title": "Aluvision visit",
+          "status": "done",
+          "people": [
+            "Femke De Latter",
+            "naomi",
+            "Linde D'Hauwe"
+          ]
+        },
+        {
+          "title": "Aluvision contact",
+          "status": "done",
+          "people": [
+            "Femke De Latter"
+          ]
+        },
+        {
+          "title": "Geschiedenis game code",
+          "status": "done",
+          "people": [
+            "Femke De Latter"
+          ]
+        },
+        {
+          "title": "Humor game code",
+          "status": "done",
+          "people": [
+            "Femke De Latter"
+          ]
+        },
+        {
+          "title": "Detectieve game code",
+          "status": "done",
+          "people": [
+            "Femke De Latter"
+          ]
+        },
+        {
+          "title": "Avontuur game code",
+          "status": "done",
+          "people": [
+            "naomi"
+          ]
+        },
+        {
+          "title": "Fantasy game code",
+          "status": "done",
+          "people": [
+            "Linde D'Hauwe"
+          ]
+        },
+        {
+          "title": "Fantasy assets",
+          "status": "done",
+          "people": [
+            "Linde D'Hauwe",
+            "naomi"
+          ]
+        },
+        {
+          "title": "Meeting simon",
+          "status": "done",
+          "people": [
+            "Linde D'Hauwe",
+            "naomi",
+            "Femke De Latter"
+          ]
+        },
+        {
+          "title": "Meeting client (dinsdag 9u)",
+          "status": "done",
+          "people": [
+            "Femke De Latter",
+            "Linde D'Hauwe",
+            "naomi"
+          ]
+        }
+      ]
     },
     {
       "week": 6,
       "start": "2026-11-30",
       "end": "2026-12-06",
-      "tasks": []
+      "tasks": [
+        {
+          "title": "blogpost testing",
+          "status": "todo",
+          "people": []
+        },
+        {
+          "title": "blogpost coach meeting",
+          "status": "todo",
+          "people": []
+        },
+        {
+          "title": "cardboard prototyping  handheld controllers",
+          "status": "done",
+          "people": [
+            "Femke De Latter"
+          ]
+        },
+        {
+          "title": "boeken halen uit de kringloop",
+          "status": "todo",
+          "people": [
+            "Linde D'Hauwe",
+            "Femke De Latter",
+            "naomi"
+          ]
+        },
+        {
+          "title": "slides client meeting 4 preppen",
+          "status": "todo",
+          "people": []
+        },
+        {
+          "title": "totem technicals uitwerken",
+          "status": "doing",
+          "people": []
+        },
+        {
+          "title": "totem onderdelen bestellen",
+          "status": "doing",
+          "people": [
+            "Linde D'Hauwe"
+          ]
+        },
+        {
+          "title": "totem ‘vraag van de dag’ uitdenken",
+          "status": "doing",
+          "people": [
+            "Linde D'Hauwe"
+          ]
+        },
+        {
+          "title": "booklist integreren in project",
+          "status": "done",
+          "people": [
+            "Linde D'Hauwe"
+          ]
+        },
+        {
+          "title": "prep testing @ school",
+          "status": "doing",
+          "people": [
+            "Linde D'Hauwe"
+          ]
+        },
+        {
+          "title": "prep testing 1",
+          "status": "doing",
+          "people": [
+            "Linde D'Hauwe",
+            "Femke De Latter"
+          ]
+        },
+        {
+          "title": "games coderen (tweaken en afwerken?)",
+          "status": "doing",
+          "people": [
+            "naomi",
+            "Linde D'Hauwe",
+            "Femke De Latter"
+          ]
+        },
+        {
+          "title": "blender model handheld controller",
+          "status": "todo",
+          "people": []
+        },
+        {
+          "title": "nieuwe onderdelen bestellen controllers",
+          "status": "done",
+          "people": [
+            "Femke De Latter"
+          ]
+        },
+        {
+          "title": "testing @ school",
+          "status": "todo",
+          "people": [
+            "Femke De Latter",
+            "naomi",
+            "Linde D'Hauwe"
+          ]
+        },
+        {
+          "title": "testing 1",
+          "status": "todo",
+          "people": [
+            "Femke De Latter",
+            "naomi",
+            "Linde D'Hauwe"
+          ]
+        },
+        {
+          "title": "contacting 4Urenting",
+          "status": "todo",
+          "people": []
+        },
+        {
+          "title": "coach meeting",
+          "status": "todo",
+          "people": [
+            "Femke De Latter",
+            "naomi",
+            "Linde D'Hauwe"
+          ]
+        },
+        {
+          "title": "client meeting 4",
+          "status": "todo",
+          "people": [
+            "Femke De Latter",
+            "naomi",
+            "Linde D'Hauwe"
+          ]
+        }
+      ]
     }
   ],
   "deadlines": [
     {
       "title": "Pitchdeck",
-      "status": "todo",
+      "status": "done",
       "date": "2026-11-01"
     },
     {
+      "title": "client meeting",
+      "status": "done",
+      "date": "2026-11-12"
+    },
+    {
+      "title": "Coach meeting",
+      "status": "done",
+      "date": "2026-11-16"
+    },
+    {
+      "title": "Client meeting",
+      "status": "done",
+      "date": "2026-11-17"
+    },
+    {
       "title": "Project pitch",
-      "status": "todo",
+      "status": "done",
       "date": "2026-11-20"
     },
     {

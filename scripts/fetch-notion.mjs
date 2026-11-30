@@ -55,11 +55,15 @@ function readRow(row) {
   const props = Object.values(row.properties);
   const status = props.find((p) => p.type === 'status')?.status ?? props.find((p) => p.type === 'select')?.select;
   const date = props.find((p) => p.type === 'date')?.date;
+  const day = date?.start ? localDate(date.start) : undefined;
+  // A row without a status column (like a meeting) counts as done once its date has passed.
+  const hasStatus = props.some((p) => p.type === 'status' || p.type === 'select');
+  const today = new Date().toLocaleDateString('en-CA', { timeZone: TIME_ZONE });
   return {
     title: text(props.find((p) => p.type === 'title')?.title),
-    status: { 'In progress': 'doing', Done: 'done' }[status?.name] ?? 'todo',
+    status: !hasStatus && day && day < today ? 'done' : ({ 'In progress': 'doing', Done: 'done' }[status?.name] ?? 'todo'),
     people: props.filter((p) => p.type === 'people').flatMap((p) => p.people.map((u) => u.name).filter(Boolean)),
-    date: date?.start ? localDate(date.start) : undefined,
+    date: day,
   };
 }
 

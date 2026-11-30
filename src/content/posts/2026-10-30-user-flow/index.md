@@ -14,6 +14,10 @@ After the [feedback from our peers](../2026-10-30-pitch-to-peers/), we mapped ou
 
 ![Slide "User flow" with the main steps from spotting the installation to experiencing Boektopia further](./user-flow-slide.png)
 
+## Why a user flow?
+
+Our installation stands in a busy fair hall, and the game itself is only a few minutes of a family's day there. A user flow showed us everything around the game: how a family notices it, what they do while they wait, and where they go afterwards. Without it, we would only have designed the screen.
+
 ## The full flow
 
 1. Arrive at Boektopia

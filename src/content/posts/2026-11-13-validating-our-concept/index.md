@@ -15,6 +15,8 @@ ai: >-
 
 After choosing our concept, we wanted to look at it critically before continuing with design and development. We used three methods: **PPCO**, **MoSCoW** and the **Speedboat**. Each method looked at our concept from a different angle: what's good about it, what definitely has to be in it, and what could slow us down or make us fail?
 
+**Why now?** Design and development take most of our time, and changing the concept after building it is expensive. So we checked it first: PPCO so we wouldn't drop good ideas too quickly, MoSCoW because our time is limited, and the Speedboat to spot risks before they happen.
+
 ## 1. PPCO
 
 PPCO stands for Pluses, Potentials, Concerns and Overcome concerns. We first looked at the strengths of our concept, then at its opportunities, and only then at our concerns. That way, we avoided dropping an idea too quickly by only looking at its problems.

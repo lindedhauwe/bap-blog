@@ -13,6 +13,15 @@ ai: >-
 
 On 15 and 16 November, we worked on the activation phase: translating our concept into the concrete experience of a visitor. We wanted to know how a family discovers, uses and leaves our installation, and what we need to design so everyone can get started easily. We used four methods: a **user journey**, a **storyboard**, **instruction guidelines** and **levels of expertise**.
 
+## Why these four methods?
+
+Each method answered a different question about our installation:
+
+- **User journey:** our game is only a small part of a visit to a busy fair. We had to see what happens before and after playing, from noticing the booth to finding a book.
+- **Storyboard:** a journey is a table of steps. A storyboard shows it as one story, with the emotions of a real family, so we could see which moments to strengthen.
+- **Instruction guidelines:** "understandable without explanation" is one of our [must-haves](../2026-11-13-validating-our-concept/#2-moscow), and not understanding what to do is the biggest cause of frustration for children ([psychology research](../2026-11-10-broader-research/#psychology)).
+- **Levels of expertise:** our players range from children who hardly play games to children who read a lot, and from parents who feel unsure about technology to parents who game. One game has to work for all of them.
+
 ## 1. User journey
 
 We mapped the full journey of a family, from walking around Boektopia to telling others about the experience. We split that journey into six phases: awareness, interest, desire, action, retention and loyalty. For each step, we wrote down what the visitor does, feels and thinks, which touchpoints they come across, and what the pain points and opportunities are.

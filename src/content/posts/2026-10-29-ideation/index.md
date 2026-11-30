@@ -14,6 +14,8 @@ ai: >-
 2. Then we brainstormed together and grouped the ideas.
 3. We voted on the ideas we liked best.
 
+**Why this approach?** Brainstorming alone first puts everyone's ideas on the table before the group influences them. Grouping and voting together then made the choice a shared one. Afterwards we checked our top ideas against the [survey results](../2026-10-29-survey-results/), which is why we later dropped the Magic Mirror (see [from two ideas to one concept](../2026-10-29-one-concept/)).
+
 ## Top idea 1: The Magic Mirror
 
 Inspired by the magic mirror from the fairy tale *Snow White*.

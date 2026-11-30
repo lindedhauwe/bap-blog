@@ -12,6 +12,8 @@ ai: >-
 
 We read the Boektopia brief and the client presentation.
 
+**Why we started here:** everything we design later has to meet the client's goal and limits. Reading the brief closely first meant we knew what Boektopia really needs (and what it can't use) before we had any ideas we'd get attached to.
+
 ## The client's goal
 
 Get more people (back) into reading. In the moment, the installation should above all **inspire or entertain**.

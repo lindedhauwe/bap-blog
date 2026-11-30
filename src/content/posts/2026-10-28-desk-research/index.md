@@ -12,6 +12,8 @@ ai: >-
 
 We looked for research on reading motivation, existing solutions and trends.
 
+**Why:** before designing anything about reading, we had to know what the real problem is. Do children read less because they *can't*, or because they don't *want* to? The answer decides what kind of installation can help.
+
 ## Key insights
 
 - Reading skill in Flanders keeps dropping (PIRLS: 547 in 2006 → 511 in 2021).

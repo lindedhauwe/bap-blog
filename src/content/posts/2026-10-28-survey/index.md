@@ -14,6 +14,10 @@ We made a short survey (max. 4 minutes) for Boektopia visitors, with questions f
 
 Age, how often they read, what stops them from reading, favourite genres, what activity they'd like most, how long they want to wait, and "I would read more if…".
 
+## Why a survey?
+
+We didn't have any data about Boektopia families yet, and our visit to the fair was only a few days later. A short online survey let us reach families quickly and check our first assumptions: which genres, how long, alone or together. We asked parents and children separately, because our target audience is split, and kept it under 4 minutes so families would actually finish it.
+
 ## Where
 
 Online, and via friends and family.

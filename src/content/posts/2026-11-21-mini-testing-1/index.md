@@ -32,6 +32,10 @@ We asked him to:
 
 </div>
 
+## Why test this early?
+
+"Understandable without explanation" is one of our must-haves, so we wanted to know as soon as possible whether a child understands the game on their own. A small test with one child on a laptop was quick to set up while the controllers weren't ready yet. It can't tell us everything (see below), but it already gave us two changes.
+
 ## What we observed
 
 - He **understood right away** what he had to do. He plays online games himself, so he's used to online games like this.

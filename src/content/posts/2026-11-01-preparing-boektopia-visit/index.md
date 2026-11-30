@@ -14,6 +14,10 @@ On Monday 2 November we're visiting Boektopia in Kortrijk Xpo. To get the most o
 
 ![Our preparation on FigJam: things to observe and interview questions for parents and children](./visit-preparation.png)
 
+## Why observe and interview?
+
+Our survey told us what families *say* they want, but not how they behave at the fair itself. By observing, we could see the real situation: the space, the queues, the noise, and whether parents join in or watch. We kept the interviews under 5 minutes, because families are there for a day out, not for us.
+
 ## What we'll observe
 
 - **Flow and queues:** how long do families stay at an activity? Where do queues form, and what do children do while they wait?

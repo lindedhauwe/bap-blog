@@ -9,6 +9,8 @@ ai: >-
   Claude (AI) turned our Dutch preparation, slides and notes of the meeting into this English post. The slides and questions are our own, and the feedback comes from the client.
 ---
 
+We had another meeting with the client, at **9:00 in the morning**.
+
 ## Our preparation
 
 We wanted to **present** four things to the client:
@@ -87,3 +89,4 @@ Changing the genre vote into a **question of the day**, based on the client's fe
 - Send the client a **link to the games this week**.
 - Continue with a **rug** for the installation, and take it into account in our contact with 4U Renting and Aluvision.
 - Keep working out the **live counter** with the question of the day.
+- Send the client an invitation for a **new meeting next week**.

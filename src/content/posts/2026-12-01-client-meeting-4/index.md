@@ -80,7 +80,7 @@ In our [previous meeting](../2026-11-24-client-meeting-3/), the client wondered 
 
 ## What did we learn?
 
-Changing the genre vote into a **question of the day**, based on the client's feedback of last week, was the right choice. The floor is decided too, so we can take that into account for the installation. For the games, screenshots only show so much: she wants to **experience them herself**.
+Changing the genre vote into a **question of the day**, based on the client's feedback from last week, was the right choice. The floor is decided too, so we can take that into account for the installation. For the games, screenshots only show so much: she wants to **experience them herself**.
 
 ## Next steps
 

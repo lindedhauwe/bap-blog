@@ -43,6 +43,16 @@ We needed **five wires** in total:
 4. **Button 2, COM** to the blue rail.
 5. **Button 2, NO** to the row of **pin 5**.
 
+<div class="carousel" aria-label="The wiring: the schema and our setup">
+
+![Wiring schema made by Claude, with Dutch labels: both buttons have one blue wire to the GND rail and one orange wire to pin 4 or pin 5 of the ESP32-S3](./schema-esp32.png)
+
+![Our setup from above: two arcade buttons connected with green and yellow wires to the breadboard with the ESP32-S3](./picture-setup01.png)
+
+![Close-up of the ESP32-S3 on the breadboard, with the yellow signal wires and the blue GND wire](./picture-setup02.png)
+
+</div>
+
 ## The test code
 
 ```cpp

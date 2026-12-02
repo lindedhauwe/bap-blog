@@ -7,7 +7,7 @@ olr: [OLR03-T-4, OLR05-I-3]
 authors: [femke]
 ai: >-
   Claude (AI) turned our Dutch notes into this English post.
-draft: true
+draft: false
 ---
 
 ## What did we do?
@@ -112,6 +112,6 @@ From this test, we noted a few ideas for the game:
 
 - Put the **tutorial text inside the frames** and make sure the text at the start doesn't move.
 - Add a **hint sign** when a player does nothing for a while.
-- Make it clearer that you have to **click on the chest** at the end.
+- Make it clearer that you have to **click on the chest** at the end. (adventure game)
 - Fix the **left/right split** and the **magnifying glass glitch** in the detective game.
 - Test the **button** again once our **3D-printed controllers** are ready.

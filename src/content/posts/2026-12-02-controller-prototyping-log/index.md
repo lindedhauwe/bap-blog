@@ -54,7 +54,13 @@ We modelled it in **Blender** with the help of **Claude**, for efficiency and to
 
 ### First version
 
-<!-- TODO: add Blender screenshots of the first version (both halves) -->
+<div class="carousel" aria-label="The first version in Blender">
+
+![The first version in Blender, next to the 170-point breadboard that doesn't fit](blender-first-version.png)
+
+![The other half of the shell](blender-other-half.png)
+
+</div>
 
 - **Inside:** only the MPU-6050, with female Dupont wires straight on its pins. There's **no buzzer** and **no mini breadboard**: a 170-point breadboard (47 × 35 × 8.5 mm) doesn't fit in the 36 mm inner space.
 - After this version, we still had to check a few things:
@@ -78,7 +84,15 @@ This changed a few things, because we had designed the controller **without vibr
 
 **Conclusion:** our prototype stays **without a buzzer**. The shell has a place for it, but we **won't wire it** for now. That's **future work**.
 
-<!-- TODO: add the screenshot of the 6-wire cables and the render with the buzzer -->
+<div class="carousel" aria-label="Adding the vibration motor">
+
+![The shell with a holder for the vibration motor](blender-buzzer.png)
+
+![A close-up of the vibration motor above the accelerometer](buzzer-holder.png)
+
+![6-wire coiled cables are a lot more expensive](six-wire-cables.png)
+
+</div>
 
 ### Two variants for the accelerometer
 
@@ -86,6 +100,8 @@ Our two MPU boards have their **pins in different directions**, so we made **two
 
 - **A** holds the board upright in a slot.
 - **B** holds it across the tube, with the pins pointing down to the open side.
+
+![Variant A (left) and variant B (right)](shell-variants.png)
 
 ### Closing the shell
 
@@ -97,7 +113,21 @@ We compared three ways to close the two halves:
 | **Snap-fit inside** | Looks nice | Harder to open again, which can cause damage |
 | **Snap-fit outside** | Easy to open, OK for testing and the proof of concept | Looks less nice, and children can open it more easily |
 
-<!-- TODO: add renders of the three closing options -->
+<div class="carousel" aria-label="The three closing options">
+
+![Closing with screws](closing-screws.png)
+
+![The snap-fit inside](closing-snap-inside-01.png)
+
+![The snap-fit inside, from another angle](closing-snap-inside-02.png)
+
+![The small holes on the side for a paperclip](closing-paperclip-holes.png)
+
+![The snap-fit outside](closing-snap-outside-01.png)
+
+![The snap-fit outside, from another angle](closing-snap-outside-02.png)
+
+</div>
 
 We chose the **snap-fit inside**, and solved its downside with **four small holes on the side**: you push a **paperclip** through them to open the shell without damage. Children can't open it. This is the version we're going to **3D print**.
 
@@ -109,7 +139,21 @@ Each half is one closed solid, there's no overlap when closed, and the wall behi
 
 Next, we had to get the signal from the handheld to the ESP in the docking station. Claude made a **cable plan per player**. Player 1 and player 2 are identical, only the ESP pins are different.
 
-<!-- TODO: add the cable plan image and the photos of the RJ10 sockets, the coiled cord and the MPU with wires -->
+![The cable plan per player](cable-plan.png)
+
+<div class="carousel" aria-label="The parts for the cable">
+
+![The RJ10 sockets](rj10-sockets.png)
+
+![The coiled cord](coiled-cord.png)
+
+![The coiled cord with its RJ10 plug](coiled-cord-hand.png)
+
+![The MPU-6050 with Dupont wires](mpu-wires-01.png)
+
+![The MPU-6050 with Dupont wires, from another angle](mpu-wires-02.png)
+
+</div>
 
 The chain looks like this:
 
@@ -153,7 +197,7 @@ Because this plan came from Claude, I wanted to check it with people who know mo
 
 Once everything was wired up, the coiled cord **didn't work**. The Serial Monitor kept showing the same error: *"MPU speler 1 niet gevonden, status 4"*, which means the ESP gets **no answer** from the sensor over SDA and SCL.
 
-<!-- TODO: add the status 4 decision tree, the Serial Monitor screenshot and the pull-up plan -->
+![The Serial Monitor kept showing status 4](serial-monitor-status-4.png)
 
 To find the cause, we followed a **decision tree** for status 4:
 
@@ -163,9 +207,13 @@ To find the cause, we followed a **decision tree** for status 4:
 4. Are the wires in the **right row**? (8 is below 18, 9 is below 46.)
 5. **Short wires:** connect the MPU without the cable. If that works, the **cable is the problem**.
 
+![The decision tree for status 4](status-4-decision-tree.png)
+
 Everything beeped correctly, and with short wires the sensor worked. So the problem was the **coiled cord** itself.
 
 We also tried **pull-up resistors** across the breadboard gap, to make the signal on SDA and SCL stronger. We tested with **5.1 kΩ** and **2 kΩ**, and lowered the I2C speed down to **10 kHz**. None of it helped: still **status 4**.
+
+![The plan for the coiled cord with pull-up resistors](pull-up-plan.png)
 
 Our best guess is that the **flat, untwisted telephone wires** in the coiled cord disturb the fast I2C signal (see [Problems and fixes](#problems-and-fixes)).
 
@@ -177,9 +225,6 @@ Our best guess is that the **flat, untwisted telephone wires** in the coiled cor
 ## Wiring plans, code and files
 
 We made step-by-step wiring plans for every setup. Most of them also exist as a PDF.
-
-<!-- TODO: add screenshots or PDFs of the plans (the plan pages themselves are private) -->
-
 | Plan | What it shows | Used on |
 | --- | --- | --- |
 | Controller aansluiten | The first MPU-6050 + button on the ESP32-S3 | 21 Nov |

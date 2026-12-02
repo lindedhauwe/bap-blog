@@ -95,7 +95,7 @@ We compared three ways to close the two halves:
 | --- | --- | --- |
 | **Screws** | | Needs extra material, and the halves don't click together on their own |
 | **Snap-fit inside** | Looks nice | Harder to open again, which can cause damage |
-| **Snap-fit outside** | Easy to open, OK for testing | Looks less nice, and children can open it more easily |
+| **Snap-fit outside** | Easy to open, OK for testing and the proof of concept | Looks less nice, and children can open it more easily |
 
 <!-- TODO: add renders of the three closing options -->
 

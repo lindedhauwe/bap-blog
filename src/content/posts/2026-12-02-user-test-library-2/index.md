@@ -16,7 +16,7 @@ After our [first user test](../2026-11-30-user-test-library-kortrijk/), we went 
 
 Last time it was a quiet Monday, so we only tested with two children. This time, on the advice of someone who works at the library, we came on a **Wednesday afternoon**, one of the **busiest moments** of the week.
 
-That worked: we were able to test with **6 children**. Before every test, we first asked the **parents for permission**.
+That worked: we started around **16:40**, and in **just under an hour** we were able to test with **6 children**. Before every test, we first asked the **parents for permission**.
 
 ## How we prepared
 

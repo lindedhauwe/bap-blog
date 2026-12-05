@@ -50,15 +50,17 @@ Earlier that week, we got the list of **OLRs** each expert would look at. We pre
 
 ### Our booth
 
-We could choose our own spot in the Buda for the booth. We set up the game on a **big screen**, the **two arcade buttons** on a wooden crate next to it, and our posters on the boards behind it. Next to the screen stood our **vote box** with the **question of the day**, where visitors can vote yes or no.
+We could choose our own spot in the Buda for the booth, and set everything up before the presentations.
 
-<div class="carousel" aria-label="Our testing booth">
+![Setting up the booth and hanging up the posters](setting-up.jpg)
+
+The end result: the game on a **big screen**, the **two arcade buttons** on a wooden crate next to it, and our posters on the boards behind it. Next to the screen stood our **vote box** with the **question of the day**, where visitors can vote yes or no.
+
+<div class="carousel" aria-label="Our finished testing booth">
 
 ![Our testing booth with the game on the big screen](booth01.jpg)
 
 ![The booth with our posters on the boards](booth02.jpg)
-
-![Hanging up the posters](setting-up.jpg)
 
 </div>
 

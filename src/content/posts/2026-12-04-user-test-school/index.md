@@ -2,7 +2,7 @@
 title: User test at school
 date: 2026-12-04
 description: We tested our game at school.
-tags: [ux]
+tags: [ux, design, development, feedback]
 olr: [OLR03-T-4, OLR05-I-3]
 authors: [femke]
 ai: >-

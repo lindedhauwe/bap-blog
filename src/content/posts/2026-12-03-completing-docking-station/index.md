@@ -16,9 +16,9 @@ Until now, we had tested every part of our installation **separately**. Today we
 
 - The **two controllers**
 - The **two arcade buttons**
-- The **screen**
+- The **screen** 
 
-Then we built it all into **one box**: our **docking station**.
+Then we built it all into **one box**: our **docking station**. Underneath will be filled with books that we will decorate ourselves too.
 
 We were allowed to **borrow two arcade buttons** from school.
 

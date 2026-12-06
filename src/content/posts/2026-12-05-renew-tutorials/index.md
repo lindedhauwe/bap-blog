@@ -4,7 +4,7 @@ date: 2026-12-05
 description: Kids skipped our written instructions at the playtest, so we rebuilt the tutorials to be less overwhelming.
 tags: [ux, design]
 olr: [OLR03-T-4, OLR05-I-3]
-author: [naomi]
+authors: [naomi]
 ai: >-
   Claude (AI) tightened up our draft text and removed repeated explanations.
 draft: false

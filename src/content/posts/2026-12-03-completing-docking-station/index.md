@@ -36,6 +36,24 @@ We were allowed to **borrow two arcade buttons** from school.
 
 </div>
 
+Then we put everything together: the ESP32 and the breadboard went inside the box, the two buttons on the lid, and the controllers on their cables. For now, the controllers are taped up, with **"boven"** (top) and **"onder"** (bottom) written on them so we know which way to hold them.
+
+<div class="carousel" aria-label="Putting the buttons and controllers together">
+
+![The ESP32 and breadboard inside the box, with the buttons wired to the lid](box-inside.jpg)
+
+![The lid with the two buttons, seen from above](box-face.jpg)
+
+![The closed box with the buttons and a controller next to it](box-side.jpg)
+
+![A controller with "boven" (top) written on it](controller-top.jpg)
+
+![The other side of the controller, with "onder" (bottom)](controller-bottom.jpg)
+
+![The end of the controller, where the cable comes out](controller-end.jpg)
+
+</div>
+
 Once everything was connected, we hooked it up to the **screen**.
 
 <div class="carousel" aria-label="The docking station with the screen">

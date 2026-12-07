@@ -7,7 +7,7 @@ olr: [OLR06-I-1, OLR09-I-1]
 authors: [femke]
 ai: >-
   Claude (AI) turned our Dutch notes of the meeting into this English post. The questions are our own and the feedback comes from our coach.
-draft: true
+draft: false
 ---
 
 **Meeting:** Monday 7 December, 14:00.
@@ -62,7 +62,7 @@ There are development expert desks on **Thursday and Friday**, but we can only g
 
 ## Next steps
 
-- **Prioritise the smaller tasks** by how important they are. Also devine the tasks, now more important than ever!
+- **Prioritise the smaller tasks** by how important they are. Also divide the tasks, now more important than ever!
 - Ask the client at our meeting **tomorrow, Tuesday 8 December**, what they thought of the deployed game, and if they own the rights to the character sounds.
 - Replace the breadboard wires with the **parts we already bought**.
 - Ask Claude to look for the **calibration** problem again.

@@ -71,6 +71,10 @@ We showed the **new design** of the stamp cards: a **lighter** version of the fr
 
 Since [last week's meeting](../2026-12-01-client-meeting-4/), the client **hadn't played the games herself yet**.
 
+### The setup
+
+After seeing our first setup test, the client asked if we're **still working with the big Aluvision screen**, because she still really wants that. Our answer: **yes**, we're still using that screen.
+
 ### The controllers
 
 We should look again at how we can make the controllers **even sturdier**. From experience, they know that things like **headphones break easily**.
@@ -107,12 +111,13 @@ Her answer: this year, they had **27,500 printed per location**.
 
 ## What did we learn?
 
-The client's answers help us make a few decisions: the voting box gets **cardboard, replaceable questions**, sound is best kept **quiet or on headphones**, and we **can't use voices of existing characters** without permission from the publisher.
+The client's answers help us make a few decisions: the voting box gets **cardboard, replaceable questions**, sound is best kept **quiet or on headphones**, and for the **voices of existing characters**, Boektopia needs **permission from the publisher**.
 
 ## Next steps
 
-- Make the **controllers sturdier**.
+- Test with our **current controllers** at the **library** with children, on **Wednesday 9 December**.
+- Look at how we can make the controllers **easier to replace**, for example with **Wago connectors**.
 - Work out the voting box stand with **replaceable cardboard questions**.
 - Look into **headphones** for the sound of our game.
-- Replace or remove the **voices of existing characters** in our soundtracks.
+- Keep the **voices** in our soundtracks, and **advise Boektopia to ask the publisher for permission** to use them.
 - Finish the other **price calculations**, and base the number of **stamp cards** on the **27,500 per location**.

@@ -7,7 +7,7 @@ olr: [OLR02-I-1, OLR06-I-1, OLR09-I-1]
 authors: [femke]
 ai: >-
   Claude (AI) turned our slides and Dutch notes of the meeting into this English post. The slides and questions are our own, and the feedback comes from the client.
-draft: true
+draft: false
 ---
 
 We had another meeting with the client, at **9:00 in the morning**.

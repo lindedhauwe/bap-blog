@@ -51,6 +51,14 @@ Our setup: a laptop with the game, and the **docking station** in front of it, w
 - Can they handle the controllers well?
 - Are they distracted by the sound?
 
+### Roles
+
+| Who | What they did |
+| --- | --- |
+| **Naomi** | Took notes |
+| **Linde and Femke** | Explained the game, talked to the parents, timed the tests and took photos |
+| **Linde** | Played along with the child who came on her own |
+
 ### Explaining the test
 
 At the start, we told them: *"We're students making a game for Boektopia. Would you like to test it?"* After that, we only helped when they were **really stuck**, and otherwise let them play while we observed.
@@ -87,11 +95,11 @@ While they played, we **actively asked for feedback**: *What do you think you ha
 
 We also wanted to see **how children hold the controller**: do they put their thumb and fingers on the **finger prints**, and do they really hold the **top side up**?
 
-<div class="carousel" aria-label="The model of our controller with finger prints">
+<div class="carousel" aria-label="The clay model of our controller with finger prints">
 
-![The grey model of our controller, with the finger prints on it](controller-model.jpg)
+![The clay model of our controller, with the finger prints on it](controller-model.jpg)
 
-![The model of the controller held in a hand, with the thumb on the round print](controller-model-hand.jpg)
+![The clay model of the controller held in a hand, with the thumb on the round print](controller-model-hand.jpg)
 
 </div>
 
@@ -162,9 +170,9 @@ Ideas from this test:
 
 ![Pressing the button while holding the controller, with the arrow on top](test3-04.jpg)
 
-![Holding the grey model of the controller](test3-05.jpg)
+![Holding the clay model of the controller](test3-05.jpg)
 
-![The grey model of the controller in her hand, from another angle](test3-06.jpg)
+![The clay model of the controller in her hand, from another angle](test3-06.jpg)
 
 </div>
 

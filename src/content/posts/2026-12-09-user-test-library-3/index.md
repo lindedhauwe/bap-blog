@@ -7,7 +7,7 @@ olr: [OLR03-T-4, OLR05-I-3]
 authors: [femke]
 ai: >-
   Claude (AI) turned our Dutch FigJam boards with the preparation and results into this English post.
-draft: true
+draft: false
 ---
 
 ## What did we do?

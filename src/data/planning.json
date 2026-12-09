@@ -547,14 +547,151 @@
       "end": "2026-12-06",
       "tasks": [
         {
-          "title": "blogpost testing",
+          "title": "blogpost testing @ school",
+          "status": "done",
+          "people": [
+            "Femke De Latter"
+          ]
+        },
+        {
+          "title": "nieuwe poging controller met USB kabels",
+          "status": "done",
+          "people": [
+            "Femke De Latter"
+          ]
+        },
+        {
+          "title": "solderen van controller parts",
+          "status": "done",
+          "people": [
+            "Femke De Latter",
+            "naomi",
+            "Linde D'Hauwe"
+          ]
+        },
+        {
+          "title": "doos kopen Bpost",
+          "status": "done",
+          "people": [
+            "Femke De Latter"
+          ]
+        },
+        {
+          "title": "3D printen controllers",
+          "status": "done",
+          "people": [
+            "Femke De Latter"
+          ]
+        },
+        {
+          "title": "blogpost testing 2 @ bib",
+          "status": "done",
+          "people": [
+            "Femke De Latter"
+          ]
+        },
+        {
+          "title": "Sound effects zoeken",
+          "status": "doing",
+          "people": [
+            "Linde D'Hauwe"
+          ]
+        },
+        {
+          "title": "Stamps designen",
+          "status": "done",
+          "people": [
+            "naomi"
+          ]
+        },
+        {
+          "title": "Technicals votingbox uitwerken",
+          "status": "doing",
+          "people": [
+            "Linde D'Hauwe"
+          ]
+        },
+        {
+          "title": "Stamp cards printen",
           "status": "todo",
           "people": []
         },
         {
+          "title": "Voting technicals maken",
+          "status": "done",
+          "people": [
+            "Linde D'Hauwe"
+          ]
+        },
+        {
+          "title": "Voting box maken",
+          "status": "doing",
+          "people": [
+            "Linde D'Hauwe"
+          ]
+        },
+        {
+          "title": "blogpost client meeting",
+          "status": "done",
+          "people": [
+            "Femke De Latter"
+          ]
+        },
+        {
+          "title": "testing 2 (bib)",
+          "status": "done",
+          "people": [
+            "Femke De Latter",
+            "Linde D'Hauwe"
+          ]
+        },
+        {
+          "title": "games tweaken (big to do list)",
+          "status": "doing",
+          "people": [
+            "Femke De Latter",
+            "naomi",
+            "Linde D'Hauwe"
+          ]
+        },
+        {
+          "title": "Testing improvements",
+          "status": "done",
+          "people": [
+            "Linde D'Hauwe",
+            "naomi",
+            "Femke De Latter"
+          ]
+        },
+        {
+          "title": "Dev apart op figjam",
+          "status": "done",
+          "people": [
+            "Femke De Latter"
+          ]
+        },
+        {
+          "title": "Minuutje appreciatie vr simon",
+          "status": "done",
+          "people": [
+            "Linde D'Hauwe",
+            "naomi",
+            "Femke De Latter"
+          ]
+        },
+        {
+          "title": "blogpost testing",
+          "status": "done",
+          "people": [
+            "naomi"
+          ]
+        },
+        {
           "title": "blogpost coach meeting",
-          "status": "todo",
-          "people": []
+          "status": "done",
+          "people": [
+            "Femke De Latter"
+          ]
         },
         {
           "title": "cardboard prototyping  handheld controllers",
@@ -565,7 +702,7 @@
         },
         {
           "title": "boeken halen uit de kringloop",
-          "status": "todo",
+          "status": "done",
           "people": [
             "Linde D'Hauwe",
             "Femke De Latter",
@@ -574,24 +711,28 @@
         },
         {
           "title": "slides client meeting 4 preppen",
-          "status": "todo",
-          "people": []
+          "status": "done",
+          "people": [
+            "Femke De Latter",
+            "naomi",
+            "Linde D'Hauwe"
+          ]
         },
         {
           "title": "totem technicals uitwerken",
-          "status": "doing",
+          "status": "done",
           "people": []
         },
         {
           "title": "totem onderdelen bestellen",
-          "status": "doing",
+          "status": "done",
           "people": [
             "Linde D'Hauwe"
           ]
         },
         {
           "title": "totem ‘vraag van de dag’ uitdenken",
-          "status": "doing",
+          "status": "done",
           "people": [
             "Linde D'Hauwe"
           ]
@@ -605,32 +746,27 @@
         },
         {
           "title": "prep testing @ school",
-          "status": "doing",
-          "people": [
-            "Linde D'Hauwe"
-          ]
-        },
-        {
-          "title": "prep testing 1",
-          "status": "doing",
+          "status": "done",
           "people": [
             "Linde D'Hauwe",
+            "naomi",
             "Femke De Latter"
           ]
         },
         {
-          "title": "games coderen (tweaken en afwerken?)",
-          "status": "doing",
+          "title": "prep testing 1",
+          "status": "done",
           "people": [
-            "naomi",
             "Linde D'Hauwe",
             "Femke De Latter"
           ]
         },
         {
           "title": "blender model handheld controller",
-          "status": "todo",
-          "people": []
+          "status": "done",
+          "people": [
+            "Femke De Latter"
+          ]
         },
         {
           "title": "nieuwe onderdelen bestellen controllers",
@@ -641,7 +777,7 @@
         },
         {
           "title": "testing @ school",
-          "status": "todo",
+          "status": "done",
           "people": [
             "Femke De Latter",
             "naomi",
@@ -649,8 +785,8 @@
           ]
         },
         {
-          "title": "testing 1",
-          "status": "todo",
+          "title": "testing 1 (bib)",
+          "status": "done",
           "people": [
             "Femke De Latter",
             "naomi",
@@ -659,12 +795,14 @@
         },
         {
           "title": "contacting 4Urenting",
-          "status": "todo",
-          "people": []
+          "status": "done",
+          "people": [
+            "Femke De Latter"
+          ]
         },
         {
           "title": "coach meeting",
-          "status": "todo",
+          "status": "done",
           "people": [
             "Femke De Latter",
             "naomi",
@@ -673,12 +811,248 @@
         },
         {
           "title": "client meeting 4",
+          "status": "done",
+          "people": [
+            "Femke De Latter",
+            "naomi",
+            "Linde D'Hauwe"
+          ]
+        }
+      ]
+    },
+    {
+      "week": 7,
+      "start": "2026-12-07",
+      "end": "2026-12-13",
+      "tasks": [
+        {
+          "title": "lino + cuttingtools fixen",
+          "status": "done",
+          "people": [
+            "Linde D'Hauwe"
+          ]
+        },
+        {
+          "title": "wago’s halen Gamma",
+          "status": "done",
+          "people": [
+            "Femke De Latter"
+          ]
+        },
+        {
+          "title": "slides bezorgen aan klant + vraag over druk aantal stempelkaarten",
+          "status": "done",
+          "people": [
+            "Femke De Latter"
+          ]
+        },
+        {
+          "title": "stempel - rubber lasercut uitdenken",
+          "status": "todo",
+          "people": [
+            "naomi"
+          ]
+        },
+        {
+          "title": "silent disco geluid installatie uitwerken",
+          "status": "doing",
+          "people": [
+            "Linde D'Hauwe",
+            "naomi"
+          ]
+        },
+        {
+          "title": "vervangbare controllers",
+          "status": "doing",
+          "people": [
+            "Femke De Latter"
+          ]
+        },
+        {
+          "title": "blogpost client meeting",
+          "status": "done",
+          "people": [
+            "Femke De Latter"
+          ]
+        },
+        {
+          "title": "blogpost coach meeting",
+          "status": "done",
+          "people": [
+            "Femke De Latter"
+          ]
+        },
+        {
+          "title": "drukker provider voor Boektopia (stempelkaarten)",
+          "status": "doing",
+          "people": [
+            "Femke De Latter"
+          ]
+        },
+        {
+          "title": "Claude readme",
+          "status": "done",
+          "people": [
+            "Femke De Latter"
+          ]
+        },
+        {
+          "title": "docking station technicals",
+          "status": "todo",
+          "people": [
+            "Femke De Latter"
+          ]
+        },
+        {
+          "title": "miniatuur cardboard versie votingbox",
+          "status": "todo",
+          "people": [
+            "Linde D'Hauwe"
+          ]
+        },
+        {
+          "title": "technicals votingbox",
+          "status": "todo",
+          "people": [
+            "Linde D'Hauwe"
+          ]
+        },
+        {
+          "title": "stempels maken",
+          "status": "todo",
+          "people": [
+            "Linde D'Hauwe"
+          ]
+        },
+        {
+          "title": "boeken designen & kaften",
+          "status": "doing",
+          "people": [
+            "naomi"
+          ]
+        },
+        {
+          "title": "client meeting prep",
+          "status": "done",
+          "people": [
+            "Femke De Latter"
+          ]
+        },
+        {
+          "title": "Stembox mooimaken",
+          "status": "todo",
+          "people": [
+            "Linde D'Hauwe"
+          ]
+        },
+        {
+          "title": "kalibratie fixen controllers",
+          "status": "todo",
+          "people": [
+            "Femke De Latter"
+          ]
+        },
+        {
+          "title": "coach meeting (maandag)",
+          "status": "done",
+          "people": [
+            "Femke De Latter",
+            "naomi",
+            "Linde D'Hauwe"
+          ]
+        },
+        {
+          "title": "client meeting (dinsdag)",
           "status": "todo",
           "people": [
             "Femke De Latter",
             "naomi",
             "Linde D'Hauwe"
           ]
+        },
+        {
+          "title": "prijsberekening(en)",
+          "status": "doing",
+          "people": [
+            "Femke De Latter"
+          ]
+        },
+        {
+          "title": "game tweaken - grote to do list",
+          "status": "doing",
+          "people": [
+            "Femke De Latter",
+            "naomi",
+            "Linde D'Hauwe"
+          ]
+        },
+        {
+          "title": "klei controller handvaten maken",
+          "status": "done",
+          "people": [
+            "Femke De Latter"
+          ]
+        },
+        {
+          "title": "klei kopen",
+          "status": "done",
+          "people": [
+            "Femke De Latter"
+          ]
+        },
+        {
+          "title": "sound effects",
+          "status": "doing",
+          "people": [
+            "Linde D'Hauwe",
+            "naomi"
+          ]
+        },
+        {
+          "title": "testing @ bib met echte controllers",
+          "status": "todo",
+          "people": [
+            "Femke De Latter",
+            "naomi",
+            "Linde D'Hauwe"
+          ]
+        }
+      ]
+    },
+    {
+      "week": 8,
+      "start": "2026-12-14",
+      "end": "2026-12-20",
+      "tasks": [
+        {
+          "title": "Presentatie uitdenken",
+          "status": "todo",
+          "people": []
+        },
+        {
+          "title": "jury prep",
+          "status": "todo",
+          "people": []
+        },
+        {
+          "title": "test jury bij Simon",
+          "status": "todo",
+          "people": []
+        },
+        {
+          "title": "prijsberekening bundel",
+          "status": "todo",
+          "people": []
+        },
+        {
+          "title": "handleiding voor de klant",
+          "status": "todo",
+          "people": []
+        },
+        {
+          "title": "process video (olr’s)",
+          "status": "todo",
+          "people": []
         }
       ]
     }
@@ -711,7 +1085,7 @@
     },
     {
       "title": "Test moment",
-      "status": "todo",
+      "status": "done",
       "date": "2026-12-03"
     },
     {

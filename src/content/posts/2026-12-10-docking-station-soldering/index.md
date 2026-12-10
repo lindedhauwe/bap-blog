@@ -142,7 +142,7 @@ We found **neodymium magnet discs** of 12 × 3 mm at GAMMA, 6 for **€6.99**. T
 
 ![Neodymium magnet discs of 12 × 3 mm at GAMMA](magnets.jpg)
 
-In the end, we ordered **smaller neodymium magnets** on bol.com: **20 round magnets of 8 × 2 mm** for **€7.96**. They should arrive **tomorrow, Friday 11 December**, and then we can make the controllers **click into the holders** the way we want.
+In the end, we ordered **smaller neodymium magnets** on bol.com: **20 round magnets of 8 × 2 mm** for **€7.96**. They should arrive **tomorrow, Friday 11 December**, and then we can make the controllers **click into the holders** the way we want. The magnets can be worked perfectly into the **clay covers** of our controllers.
 
 ![The magnets we ordered: 20 round neodymium magnets of 8 × 2 mm on bol.com](magnets-ordered.jpg)
 

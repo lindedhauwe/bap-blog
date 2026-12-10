@@ -7,7 +7,7 @@ olr: [OLR04-I-2, OLR02-I-1]
 authors: [femke]
 ai: >-
   I used Claude (AI) to model the handheld shells in Blender, for efficiency and to get the structure right. I checked its models myself, for example the cable hole and whether all the pieces were connected, because it sometimes left pieces floating. Claude also made the cable plan, the status 4 decision tree, the pull-up plan and the code for two players. I checked the cable plan with people who know more about soldering, and we built and tested everything ourselves. Claude also turned my prototyping notes into this English post.
-draft: true
+draft: false
 ---
 
 ## Where we are now

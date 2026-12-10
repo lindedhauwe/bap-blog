@@ -138,7 +138,7 @@ We asked **Claude** if that was a smart idea. Its answer:
 - **Safety.** Neodymium magnets are small and dangerous if a child swallows them, and younger brothers and sisters will be around too. They have to be **completely enclosed**, in a slot in the 3D print with glue or something over them, so they can **never come loose**.
 - **A quick fix in the code.** The strange calibration comes from the **accelerometer calibration**, which assumes the controller lies flat with the top up. Calibrating only the **gyroscope** works in any position, as long as the controller lies still. The accelerometer then uses its factory settings, which are usually good enough. If the controller calibrates well in any position after that, the magnets are mostly an extra for user-friendliness. Claude would do both.
 
-We found **neodymium magnet discs** of 12 × 3 mm at GAMMA, 6 for **€6.99**. Their weight is good for our **clay controllers**.
+We found **neodymium magnet discs** of 12 × 3 mm at GAMMA, 6 for **€6.99**. Their weight is good for the **clay covers** of our controllers.
 
 ![Neodymium magnet discs of 12 × 3 mm at GAMMA](magnets.jpg)
 

@@ -7,7 +7,7 @@ olr: [OLR04-I-2, OLR02-I-1]
 authors: [femke]
 ai: >-
   Claude (AI) made both soldering plans, gave advice about the magnets, and wrote a report of my soldering days that I used for this post. I did the soldering and measuring myself. Claude also turned my Dutch notes into this English post.
-draft: true
+draft: false
 ---
 
 ## What did we do?

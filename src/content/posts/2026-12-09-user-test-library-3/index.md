@@ -213,3 +213,4 @@ Ideas from this test:
 - Improve the **fading spots** in the history game, and let players sweep on the object.
 - Let the characters in the comedy game **move slower**, fix **Timon's wobble**, and look at the wording of the question.
 - Keep improving the **direction and calibration** of the controllers.
+- Finishing the docking station & the voting box technicals.

@@ -1,5 +1,5 @@
 ---
-title: "UX expert desk 3"
+title: "UX Expert Desk 3"
 date: 2026-12-11
 description: We had two UX consults today, one about the jury and one about the feedback on our test moment.
 tags: [ux, feedback]

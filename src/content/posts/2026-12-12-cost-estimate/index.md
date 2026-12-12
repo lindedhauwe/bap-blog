@@ -7,7 +7,7 @@ olr: [OLR02-I-1, OLR06-I-1]
 authors: [femke]
 ai: >-
   Claude (AI) helped estimate how many stamp cards to print. Claude also turned my FigJam board, cost estimate PDF and Dutch notes into this English post. I collected the prices, emailed the print partners and made the cost estimate myself.
-draft: true
+draft: false
 ---
 
 For the jury on **Thursday 17 December**, we want to give Boektopia a price estimate that is as correct as possible. So I collected the prices of every part of Kaboeko on one FigJam board. For each part (LED wall, controllers, docking station, voting box, stamps and stamp cards), I listed:

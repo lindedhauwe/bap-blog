@@ -78,7 +78,8 @@ try {
       tag: topicFor(e),
       task: e.description ?? '',
       person: e.person,
-    }));
+    }))
+    .filter((e) => e.hours > 0);
 
   const manual = JSON.parse(await readFile(FILE, 'utf8')).filter((e) => !String(e.id).startsWith('toggl-'));
   const all = [...manual, ...fromToggl].sort((a, b) => a.date.localeCompare(b.date));

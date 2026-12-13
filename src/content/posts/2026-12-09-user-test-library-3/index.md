@@ -116,6 +116,22 @@ We also wanted to see **how children hold the controller**: do they put their th
 
 **4 minutes**
 
+<div class="carousel" aria-label="Photos of test 1, with the girl and the boy">
+
+![The boy holds his controller next to the docking station, with Naomi taking notes behind the table](test1-01.jpg)
+
+![The girl and the boy at the docking station, from behind, with the adventure game on the laptop](test1-02.jpg)
+
+![The girl and the boy playing the adventure game, seen over their shoulders](test1-03.jpg)
+
+![The girl and the boy watching the boat on the screen, from closer](test1-04.jpg)
+
+![The boy at the docking station, with Naomi taking notes at the table](test1-05.jpg)
+
+![The boy pulls his controller out of the holder, with the girl and Naomi behind him](test1-06.jpg)
+
+</div>
+
 - They **clicked the button** to continue, **put the controllers in the holders**, and took them out again.
 - They clicked the button to **choose a genre**. The boy knew that the girl also had to press her button.
 - After the calibration, they **clicked the button** again, because it took long before it went on to the next screen.
@@ -136,6 +152,26 @@ Ideas from this test:
 ### Test 2: two boys, both 10 – history
 
 **8 minutes**
+
+<div class="carousel" aria-label="Photos of test 2, with the two boys">
+
+![A child holds the clay model of the controller next to the docking station](test2-01.jpg)
+
+![The clay model of the controller held next to a phone, to compare the size](test2-02.jpg)
+
+![The setup from above, with the docking station and the laptop on the round table](test2-03.jpg)
+
+![The two boys at the table, seen from behind, with Naomi sitting on the floor](test2-04.jpg)
+
+![Both boys playing, seen from further away, with Naomi taking notes](test2-05.jpg)
+
+![Both boys playing, from closer, with the history game on the laptop](test2-06.jpg)
+
+![The two boys from behind at the docking station](test2-07.jpg)
+
+![A close-up from behind, with the game on the screen](test2-08.jpg)
+
+</div>
 
 - They **pressed the button** during the calibration. One boy read out *"put the controller in the holder"*, and the other followed.
 - Both clicked the button to **choose a genre**. One boy said *"so cool"*.

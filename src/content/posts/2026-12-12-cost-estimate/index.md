@@ -6,7 +6,7 @@ tags: [development, design]
 olr: [OLR02-I-1, OLR06-I-1]
 authors: [femke]
 ai: >-
-  Claude (AI) helped estimate how many stamp cards to print. Claude also turned my FigJam board, cost estimate PDF and Dutch notes into this English post. I collected the prices, emailed the print partners and made the cost estimate myself.
+  Claude (AI) helped estimate how many stamp cards to print, and partly helped set up the tables of the cost estimate: how to structure them and what should or shouldn't go in them. I collected the prices, emailed the print partners and styled the cost estimate in the Kaboeko style myself. Claude also turned my FigJam board, cost estimate PDF and Dutch notes into this English post.
 draft: false
 ---
 

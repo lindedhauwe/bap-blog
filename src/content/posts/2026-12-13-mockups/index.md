@@ -7,7 +7,7 @@ olr: [OLR02-I-1, OLR03-I-2]
 authors: [femke]
 ai: >-
   Claude (AI) built the mockups in Blender, purely for efficiency and clarity. I gave the feedback after every test and decided when a mockup was good enough. Claude also turned my FigJam boards and Dutch notes into this English post.
-draft: true
+draft: false
 ---
 
 ## What did we do?
@@ -268,6 +268,3 @@ Claude controlled Blender directly, through a connection with the Blender file o
 | 18 | The children look a bit awkward, can you use other ones? | Replaced the posing children with a boy seen from the back, looking at the voting box, with a parent behind him | A more natural scene |
 | 19 | You put 2 of the 3 team members in, add the third one too | Added the third team member | All three team members visible |
 | 20 | Put her more here (+ screenshot) → "behind the book table, so she peeks out from behind it" | Put the team member behind the book table, leaning over the books | An easter egg in the overview |
-
-## Next steps
-

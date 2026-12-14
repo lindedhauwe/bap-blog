@@ -5,7 +5,7 @@ description: The ordered stamps wouldn't arrive in time for the deadline, so I c
 tags: [design]
 olr: [OLR02-I-1, OLR03-I-1]
 authors: [linde]
-cover: ./potion-carved.jpg
+cover: ./cover.jpg
 coverAlt: A hand holding a carved lino stamp with a potion bottle icon
 ai: >-
   No AI was used in the process. Claude (AI) only turned my Dutch notes into this English post.
@@ -19,7 +19,11 @@ The stamps we wanted to order **couldn't be delivered in time** for the deadline
 
 First, I asked my old art academy, where I was a student for 12 years, if I could borrow the materials for the stamps: **lino and carving knives**. Then I went to pick them up.
 
+<div class="carousel" aria-label="The materials">
+
 ![A sheet of lino and a box of lino carving knives](lino-and-knives.jpg)
+
+</div>
 
 ## From design to lino
 

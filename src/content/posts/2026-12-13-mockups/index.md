@@ -230,6 +230,49 @@ Final.
 
 </div>
 
+## The final renders
+
+After the tests, I made a set of final renders of the stand and the voting box together. In these, there is also a holder for the stamp cards on the docking station: *"Neem hier je stempelkaart!"* ("Take your stamp card here!").
+
+<div class="carousel" aria-label="The first final renders">
+
+![The game stand from the side, with the table of books in front](final-a1.jpg)
+
+![A close-up of the docking station on the stack of genre books, with a holder for the stamp cards: "Neem hier je stempelkaart!"](final-a2.jpg)
+
+![Overview of the hall, with the voting box between the KINDERBOEKEN 8+ shelves](final-a3.jpg)
+
+![The game stand seen from above, with visitors around it](final-a4.jpg)
+
+![The voting box behind the book table, with a boy and a parent in front of it](final-a5.jpg)
+
+![Two players at the docking station in front of the LED wall, with visitors around the stand](final-a6.jpg)
+
+![A close-up of the voting box with the question of the day](final-a7.jpg)
+
+</div>
+
+Then I noticed that we **forgot to put in the real controller models**. So I made the renders one more time, now with our real controllers on coiled cables. These are the real final renders:
+
+<div class="carousel" aria-label="The real final renders, with the real controller models">
+
+![A close-up of the docking station with the real controllers on coiled cables, and the stamp card holder](final-b1.jpg)
+
+![The game stand from the side, with the table of books in front](final-b2.jpg)
+
+![The game stand seen from above, with visitors around it](final-b3.jpg)
+
+![Two players with the real controllers in front of the LED wall](final-b4.jpg)
+
+![The voting box behind the book table, with a boy and a parent in front of it](final-b5.jpg)
+
+![Overview of the hall, with the voting box between the KINDERBOEKEN 8+ shelves](final-b6.jpg)
+
+![A close-up of the voting box with the question of the day](final-b7.jpg)
+
+</div>
+
+
 ## How I prompted Claude
 
 Claude controlled Blender directly, through a connection with the Blender file on our laptop. I gave the direction and the corrections, and Claude built, placed and rendered. Afterwards, Claude made this overview of my prompts. Long prompts are shortened, but the core of every question is kept.
